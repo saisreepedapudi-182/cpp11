@@ -1,0 +1,33 @@
+//MULTILEVEL INHERITENCE
+#include<iostream>
+using namespace std;
+class shape{
+	public:
+	void display()
+	{
+		cout<<"This is shape"<<endl;
+	}
+};
+class polygon:public shape
+{
+	public:
+		void sides()
+		{
+			cout<<"A Polygon has multiple sides"<<endl;
+		}
+};
+class triangle:public polygon
+{
+	public:
+		void type()
+		{
+			cout<<"A triangle comes under a three-sided polygon"<<endl;
+		}
+};
+int main()
+{
+	triangle mytri;
+	mytri.display();
+	mytri.sides();
+	mytri.type();
+}
